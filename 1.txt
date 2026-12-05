@@ -5,3 +5,5 @@ testing m3
 feature f1
 
 feature f2
+
+feature f3
